@@ -1,0 +1,13 @@
+3
+list1
+3
+first
+second
+third
+list2
+3
+hello
+world
+new\nline
+empty
+0

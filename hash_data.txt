@@ -1,0 +1,9 @@
+7
+100
+key3	Binary & Text Serialization!
+	value_for_empty_key
+key4	Line\nWith\nNewlines
+key5	
+key6	12345
+key1	Hello
+key2	Hash Table!

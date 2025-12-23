@@ -1,0 +1,11 @@
+2
+list1
+3
+Hello
+World
+Test\nWith\nNewlines
+list2
+3
+Value1
+Value2
+Value3

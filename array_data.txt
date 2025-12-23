@@ -1,0 +1,10 @@
+3
+numbers
+3 5
+10 20 30
+texts
+3 3
+Hello World\nwith\nnewlines Tab\there
+empty
+1 2
+
